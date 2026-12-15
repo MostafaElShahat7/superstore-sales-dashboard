@@ -2,7 +2,7 @@
 
 An interactive Excel dashboard that analyzes 9,800 Superstore order lines (2015–2018) to show sales trends, top categories, regions and states, and customer segments.
 
-![Dashboard](images/dashboard.png)
+![Dashboard](images/Dashboard.png)
 
 ## Business questions
 - How did sales change over time, and is there seasonality?
