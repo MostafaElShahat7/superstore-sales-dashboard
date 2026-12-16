@@ -39,7 +39,7 @@ Based on sales data only (this dataset has no profit information):
 - Look for growth in the South and Central regions, which have the lowest sales.
 
 ## How to use
-1. Download dashboard/Superstore_Dashboard.xlsx.
+1. Download Dashboard/superstore_project.xlsx.
 2. Open it in Excel (2013 or newer, so the slicers work).
 3. Use the slicers (Year, Region, Category, Segment) to filter all charts and KPI cards.
 
@@ -48,9 +48,9 @@ Based on sales data only (this dataset has no profit information):
 - The data covers 2015–2018 only.
 
 ## Files
-- [dashboard/Superstore_Dashboard.xlsx](dashboard/Superstore_Dashboard.xlsx) - the Excel dashboard
-- [dashboard/Superstore_Dashboard.pdf](dashboard/Superstore_Dashboard.pdf) - PDF export
-- [data/superstore_dataset.csv](data/superstore_dataset.csv) - source data
+- [Dashboard/superstore_project.xlsx](Dashboard/superstore_project.xlsx) - the Excel dashboard
+- [Dashboard/Superstore sales Dashboard.pdf](Dashboard/Superstore%20sales%20Dashboard.pdf) - PDF export
+- [Data/superstore dataset.csv](Data/superstore%20dataset.csv) - source data
 
 ## Author
 Mostafa El-Shahat | [LinkedIn](https://www.linkedin.com/in/mostafa-el-shahat-3b6709249) | [GitHub](https://github.com/MostafaElShahat7)
